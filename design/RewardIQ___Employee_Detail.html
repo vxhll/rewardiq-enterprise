@@ -1,0 +1,390 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Detail — RewardIQ</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a927ea02a21598cd===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sidebar-bg': '#101828',
+        'on-sidebar': '#F8FAFC',
+        'sidebar-muted': '#94A3B8',
+        'sidebar-hover': '#1E293B',
+        'sidebar-border': '#1D2939',
+        'brand-teal': '#14B8A6',
+        'on-brand-teal': '#042F2E',
+        'teal-soft': '#CCFBF1',
+        'brand-violet': '#7C3AED',
+        'violet-soft': '#EDE9FE',
+        'light-primary': '#00685F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#CCFBF1',
+        'light-on-primary-container': '#00201C',
+        'light-secondary': '#712AE2',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EDE9FE',
+        'light-on-secondary-container': '#25005A',
+        'light-tertiary': '#924628',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCE',
+        'light-on-tertiary-container': '#370E00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'light-success': '#006E2D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#166534',
+        'light-warning': '#904D00',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#92400E',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#E2E8F0',
+        'light-inverse-surface': '#101828',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#5EEAD4',
+        'dark-primary': '#6BD8CB',
+        'dark-on-primary': '#003732',
+        'dark-primary-container': '#005049',
+        'dark-on-primary-container': '#B3FFF3',
+        'dark-secondary': '#D2BBFF',
+        'dark-on-secondary': '#3F008E',
+        'dark-secondary-container': '#5A00C6',
+        'dark-on-secondary-container': '#EADDFF',
+        'dark-tertiary': '#FFB59A',
+        'dark-on-tertiary': '#591C02',
+        'dark-tertiary-container': '#773215',
+        'dark-on-tertiary-container': '#FFDBCE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-success': '#62DF7D',
+        'dark-on-success': '#003914',
+        'dark-success-container': '#005320',
+        'dark-on-success-container': '#7FFC97',
+        'dark-warning': '#FFB77D',
+        'dark-on-warning': '#4D2600',
+        'dark-warning-container': '#6E3900',
+        'dark-on-warning-container': '#FFDCC3',
+        'dark-background': '#0B1323',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0B1323',
+        'dark-surface-dim': '#060E1E',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#060E1E',
+        'dark-surface-container-low': '#101828',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#00685F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.35px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface">
+    <div id="sidebar-backdrop" onclick="toggleSidebar()" class="fixed inset-0 bg-sidebar-bg/60 z-40 lg:hidden hidden"></div>
+
+    <!-- Persistent Left Sidebar (#101828) -->
+    <aside id="app-sidebar" class="fixed lg:sticky top-0 left-0 z-50 w-64 min-h-screen bg-sidebar-bg text-on-sidebar flex flex-col justify-between border-r border-sidebar-border transform -translate-x-full lg:translate-x-0 transition-transform duration-surface-enter ease-surface-enter shrink-0">
+      <div class="flex flex-col">
+        <div class="h-16 px-gutter-lg flex items-center justify-between border-b border-sidebar-border">
+          <a href="../overview/Overview.html" class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded bg-brand-teal flex items-center justify-center text-on-brand-teal shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2L20 7V17L12 22L4 17V7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+                <path d="M12 8V16M8 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+              </svg>
+            </span>
+            <span class="font-headline text-title-md text-on-sidebar tracking-tight">RewardIQ</span>
+          </a>
+          <button type="button" onclick="toggleSidebar()" aria-label="Close navigation" class="lg:hidden text-sidebar-muted hover:text-on-sidebar p-1">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </div>
+
+        <nav aria-label="Primary navigation" class="p-gutter-md flex flex-col gap-gutter-xs">
+          <a href="../overview/Overview.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-hover hover:text-on-sidebar font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span>Overview</span>
+          </a>
+          <a href="../employees/Employees.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-sidebar-hover text-on-sidebar font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px] text-brand-teal" aria-hidden="true">group</span>
+            <span>Employees</span>
+          </a>
+          <a href="../rewards-catalogue/RewardsCatalogue.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-hover hover:text-on-sidebar font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">redeem</span>
+            <span>Rewards Catalogue</span>
+          </a>
+          <a href="../campaigns/Campaigns.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-hover hover:text-on-sidebar font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">campaign</span>
+            <span>Campaigns</span>
+          </a>
+          <a href="../ai-recommendations/AIRecommendations.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-hover hover:text-on-sidebar font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_awesome</span>
+            <span>AI Recommendations</span>
+          </a>
+          <a href="../analytics/Analytics.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-hover hover:text-on-sidebar font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">analytics</span>
+            <span>Analytics</span>
+          </a>
+          <a href="../ai-assistant/AIAssistant.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-hover hover:text-on-sidebar font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">forum</span>
+            <span>AI Assistant</span>
+          </a>
+          <a href="../automation-center/AutomationCenter.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-hover hover:text-on-sidebar font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bolt</span>
+            <span>Automation Center</span>
+          </a>
+          <a href="../notifications/Notifications.html" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-hover hover:text-on-sidebar font-label text-label-lg">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+              <span>Notifications</span>
+            </span>
+            <span class="px-gutter-sm py-0.5 rounded-full bg-brand-violet text-on-sidebar font-label text-label-sm tabular-nums">4</span>
+          </a>
+          <a href="../settings/Settings.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-hover hover:text-on-sidebar font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span>Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md border-t border-sidebar-border">
+        <div class="px-gutter-sm py-gutter-sm rounded bg-sidebar-hover flex items-center justify-between gap-gutter-sm">
+          <div class="min-w-0">
+            <p class="font-label text-label-md text-on-sidebar truncate">Vanguard Tech India</p>
+            <p class="font-body text-body-sm text-sidebar-muted truncate">Enterprise Plan · FY26</p>
+          </div>
+          <span class="w-2 h-2 rounded-full bg-brand-teal shrink-0"></span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Contextual Header for Detail Page -->
+      <header class="sticky top-0 z-30 h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <a href="../employees/Employees.html" class="inline-flex items-center gap-1 px-gutter-sm py-gutter-xs rounded border border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+            <span>Back</span>
+          </a>
+          <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs font-label text-label-md text-light-on-surface-variant">
+            <span>RewardIQ</span>
+            <span class="material-symbols-outlined text-[16px] text-light-outline" aria-hidden="true">chevron_right</span>
+            <a href="../employees/Employees.html" class="hover:text-light-on-surface">Employees</a>
+            <span class="material-symbols-outlined text-[16px] text-light-outline" aria-hidden="true">chevron_right</span>
+            <span class="text-light-on-surface font-semibold">Ananya Sharma</span>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="../notifications/Notifications.html" aria-label="4 unread notifications" class="relative inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+            <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-light-error text-light-on-error font-label text-label-sm flex items-center justify-center tabular-nums">4</span>
+          </a>
+          <a href="../settings/Settings.html" class="flex items-center gap-gutter-sm pl-gutter-sm border-l border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMxii8yhK3vblnSj7LbRzPrtKfmxlFiF0shzUjxgwPcVSgXoU6zACKliuCmjDvmj6T4Di7DYys1TkPwgkTEdttGFLt7XYckz7vKW1oJZA7ZnGWqkVeXWpzukAAHEr-Nv7irQmAdT8if4SfiGPgMVmdled6FgxpYOQMZPIb3ugPHs4IddLpu7JT3VVdBA07ilI8dyljYuixB3CFwy6HA0JlbTDfvbFsTXcgz1OdZXXAAZxEHmqOiQ" alt="Priya Nair" class="w-8 h-8 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="92cc56e8f1760a9c===../../images/avatar_admin.jpg">
+            <div class="hidden sm:block text-left">
+              <p class="font-label text-label-md text-light-on-surface leading-tight">Priya Nair</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant leading-tight">VP People Ops</p>
+            </div>
+          </a>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-lg lg:p-gutter-xl max-w-[1440px] w-full mx-auto flex flex-col gap-gutter-lg">
+        <!-- Employee Profile Header Card -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCpIhEt1gJtSjENPMuCGysy3HH4Ds0RUOmrAY6TIsN8AkppUyCCtBFVpOsgm9TwXdDeNU-mhwXYiN5VyE6PMagk7LsdJvdXWYGj-IGE94tnzmkO2SmwjS6vlSDwe6uzKcYDv6FOofSSFeSUVOCLmr9rvCYz4UFE4CY03nz2RqVKOLvhDmH5g0xmMV-gB5JQcoe78Ze1tnrixn4Q47VNee3SfeCipI3rZht7KIP6YEbkk5sHhN_Z" alt="Ananya Sharma" class="w-16 h-16 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="d51288ee63657b6d===../../images/avatar_emp_1.jpg">
+            <div>
+              <div class="flex items-center gap-gutter-sm">
+                <h1 class="font-headline text-headline-lg text-light-on-surface">Ananya Sharma</h1>
+                <span class="px-gutter-sm py-0.5 rounded bg-light-surface-container-low font-mono text-mono-sm text-light-on-surface-variant">EMP-1042</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">Staff Backend Engineer · Engineering · Bengaluru, IN</p>
+              <p class="font-body text-body-sm text-light-outline">Joined Mar 2022 · Manager: Arvind Iyer</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-md">
+            <div class="px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary-container">
+              <p class="font-label text-label-sm">Available Balance</p>
+              <p class="font-headline text-headline-md tabular-nums">7,450 pts</p>
+            </div>
+            <a href="../ai-recommendations/AIRecommendations.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-secondary text-light-on-secondary hover:opacity-95 font-label text-label-lg transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+              <span>AI Recommend</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Preferences & Recognition Summary -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+            <h2 class="font-title text-title-sm text-light-on-surface">Reward Preferences</h2>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Travel Rewards (Primary)</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm">Gift Cards</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Wellness &amp; Tech</span>
+            </div>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-1">
+            <h2 class="font-title text-title-sm text-light-on-surface">Lifetime Points Earned</h2>
+            <p class="font-headline text-headline-lg text-light-on-surface tabular-nums">25,650 pts</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Across 9 peer &amp; manager recognitions</p>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-1">
+            <h2 class="font-title text-title-sm text-light-on-surface">Lifetime Redeemed</h2>
+            <p class="font-headline text-headline-lg text-light-on-surface tabular-nums">18,200 pts</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">6 completed redemptions (₹18,200 value)</p>
+          </article>
+        </section>
+
+        <!-- Redemption History Table -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-sm overflow-hidden">
+          <div class="p-gutter-lg border-b border-light-outline-variant">
+            <h2 class="font-title text-title-md text-light-on-surface">Redemption History</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Complete log of rewards redeemed by Ananya Sharma</p>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">Date</th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">Reward Item</th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">Category</th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">Points Used</th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">Value</th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">Status</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr class="hover:bg-light-surface-container-low">
+                  <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface-variant tabular-nums">11 Dec 2026</td>
+                  <td class="px-gutter-md py-gutter-md font-body text-body-md font-medium text-light-on-surface">Taj Experiences Travel Voucher</td>
+                  <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface-variant">Travel Rewards</td>
+                  <td class="px-gutter-md py-gutter-md font-label text-label-md text-light-on-surface tabular-nums">5,000 pts</td>
+                  <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface tabular-nums">₹5,000</td>
+                  <td class="px-gutter-md py-gutter-md"><span class="px-gutter-sm py-0.5 rounded-full bg-light-success-container text-light-on-success-container font-label text-label-sm">Fulfilled</span></td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low">
+                  <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface-variant tabular-nums">18 Nov 2026</td>
+                  <td class="px-gutter-md py-gutter-md font-body text-body-md font-medium text-light-on-surface">Amazon Pay Digital Gift Card</td>
+                  <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface-variant">Gift Cards</td>
+                  <td class="px-gutter-md py-gutter-md font-label text-label-md text-light-on-surface tabular-nums">3,000 pts</td>
+                  <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface tabular-nums">₹3,000</td>
+                  <td class="px-gutter-md py-gutter-md"><span class="px-gutter-sm py-0.5 rounded-full bg-light-success-container text-light-on-success-container font-label text-label-sm">Fulfilled</span></td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low">
+                  <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface-variant tabular-nums">04 Oct 2026</td>
+                  <td class="px-gutter-md py-gutter-md font-body text-body-md font-medium text-light-on-surface">MakeMyTrip Flight Credit</td>
+                  <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface-variant">Travel Rewards</td>
+                  <td class="px-gutter-md py-gutter-md font-label text-label-md text-light-on-surface tabular-nums">6,200 pts</td>
+                  <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface tabular-nums">₹6,200</td>
+                  <td class="px-gutter-md py-gutter-md"><span class="px-gutter-sm py-0.5 rounded-full bg-light-success-container text-light-on-success-container font-label text-label-sm">Fulfilled</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "RewardIQ",
+  "description": "Enterprise employee recognition, rewards catalogue, campaign budgeting, and AI-powered loyalty intelligence platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

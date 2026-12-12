@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  /* Sidebar & Brand */
+  --color-sidebar-bg: #101828;
+  --color-on-sidebar: #F8FAFC;
+  --color-sidebar-muted: #94A3B8;
+  --color-sidebar-hover: #1E293B;
+  --color-sidebar-border: #1D2939;
+  --color-brand-teal: #14B8A6;
+  --color-on-brand-teal: #042F2E;
+  --color-teal-soft: #CCFBF1;
+  --color-brand-violet: #7C3AED;
+  --color-violet-soft: #EDE9FE;
+
+  /* Light Semantic Tokens */
+  --color-light-primary: #00685F;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #CCFBF1;
+  --color-light-on-primary-container: #00201C;
+  --color-light-secondary: #712AE2;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #EDE9FE;
+  --color-light-on-secondary-container: #25005A;
+  --color-light-tertiary: #924628;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFDBCE;
+  --color-light-on-tertiary-container: #370E00;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FEE2E2;
+  --color-light-on-error-container: #991B1B;
+  --color-light-success: #006E2D;
+  --color-light-on-success: #FFFFFF;
+  --color-light-success-container: #DCFCE7;
+  --color-light-on-success-container: #166534;
+  --color-light-warning: #904D00;
+  --color-light-on-warning: #FFFFFF;
+  --color-light-warning-container: #FEF3C7;
+  --color-light-on-warning-container: #92400E;
+  --color-light-background: #F8FAFC;
+  --color-light-on-background: #0F172A;
+  --color-light-surface: #F8FAFC;
+  --color-light-surface-dim: #E2E8F0;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F1F5F9;
+  --color-light-surface-container: #E2E8F0;
+  --color-light-surface-container-high: #CBD5E1;
+  --color-light-surface-container-highest: #94A3B8;
+  --color-light-on-surface: #0F172A;
+  --color-light-surface-variant: #E2E8F0;
+  --color-light-on-surface-variant: #475569;
+  --color-light-outline: #64748B;
+  --color-light-outline-variant: #E2E8F0;
+  --color-light-inverse-surface: #101828;
+  --color-light-inverse-on-surface: #F8FAFC;
+  --color-light-inverse-primary: #5EEAD4;
+
+  /* Typography */
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-title: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-label: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+
+  /* Spacing Gutters */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+}
+
+@layer base {
+  body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    background-color: #F8FAFC;
+    color: #0F172A;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
